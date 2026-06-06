@@ -1,0 +1,8 @@
+{
+  "title": "Apollo project kickoff",
+  "messages": [
+    { "role": "user", "content": "Quick Apollo update: the launch deadline slipped to April 1, 2026." },
+    { "role": "user", "content": "We decided to add Redis as a caching layer for the analytics queries." },
+    { "role": "user", "content": "Jane Doe will now also own the data migration workstream." }
+  ]
+}

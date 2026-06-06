@@ -1,0 +1,11 @@
+{
+  "title": "Apollo project kickoff",
+  "messages": [
+    { "role": "user", "content": "Hey, I'm Priya, the new PM for the Apollo project." },
+    { "role": "assistant", "content": "Welcome Priya! What can you tell me about Apollo?" },
+    { "role": "user", "content": "Apollo is our customer analytics rewrite. The launch deadline is March 15, 2026." },
+    { "role": "user", "content": "We decided to use Postgres for storage and Kafka for the event pipeline." },
+    { "role": "user", "content": "Jane Doe is the tech lead. She prefers async standups over meetings." },
+    { "role": "user", "content": "Action item: I need to send the architecture doc to the team by Friday." }
+  ]
+}
